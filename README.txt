@@ -6,7 +6,7 @@ HOW TO PUT THIS SITE LIVE ON GITHUB PAGES
    Keep the folders as they are. Do NOT delete or replace the existing CNAME file in the repo.
    Commit the changes to the branch Pages publishes from (usually main).
 3. Wait a minute or two, then open these to check: /faq/, /refund-policy/, /blog/, /sitemap.xml
-4. In Google Search Console, submit https://www.knownlovedcoaching.com/sitemap.xml
+4. In Google Search Console, submit https://knownlovedcoaching.com/sitemap.xml
 5. HeyCatch analytics is installed on every page. Open the live site in a normal browser, click around,
    then press "I've installed" in your HeyCatch dashboard.
 

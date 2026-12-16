@@ -12,7 +12,7 @@ import argparse, datetime, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import newposts
 
-DOMAIN = "https://www.knownlovedcoaching.com"
+DOMAIN = "https://knownlovedcoaching.com"
 ROOT = os.getcwd()
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
