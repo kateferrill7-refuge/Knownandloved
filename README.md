@@ -1,6 +1,6 @@
 # Refuge — Faith-Based Somatic Healing Course
 
-A landing page and thank-you page for the Refuge course by [Known & Loved Coaching](https://www.knownlovedcoaching.com).
+A landing page and thank-you page for the Refuge course by [Known & Loved Coaching](https://knownlovedcoaching.com).
 
 ## Pages
 
@@ -38,6 +38,6 @@ The subdomain `refuge.knownlovedcoaching.com` points to Vercel via a CNAME recor
 ## Contact
 
 Kate — Known & Loved Coaching
-- Website: [knownlovedcoaching.com](https://www.knownlovedcoaching.com)
+- Website: [knownlovedcoaching.com](https://knownlovedcoaching.com)
 - Email: kate@knownlovedcoaching.com
 - Phone: 941-412-7030
