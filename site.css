@@ -910,7 +910,19 @@ footer {
 .post-index time { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--warm-gray); min-width: 9.5rem; }
 .post-index a { text-decoration: none; font-size: 1.05rem; }
 .post-index a:hover { text-decoration: underline; }
-.blog-card { text-decoration: none; display: block; color: inherit; }
+.blog-card { text-decoration: none; display: flex; color: inherit; }
+.blog-card-img { width: calc(100% + 4rem); max-width: none; height: auto; flex-shrink: 0; margin: -2rem -2rem 1.25rem; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 4px 4px 0 0; }
+.post-hero { width: 100%; height: auto; border-radius: 4px; margin: 0 0 2rem; display: block; }
+.post-body h2 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.6rem; color: var(--charcoal); margin: 2.5rem 0 0.75rem; line-height: 1.25; }
+.post-body h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.25rem; color: var(--charcoal-light); margin: 1.75rem 0 0.5rem; }
+.key-takeaways { background: var(--blush-light); border-left: 3px solid var(--rose); border-radius: 0 4px 4px 0; padding: 1.25rem 1.5rem; margin: 0 0 2rem; }
+.key-takeaways h2 { margin: 0 0 0.6rem; font-size: 1.35rem; }
+.key-takeaways ul { margin: 0; padding-left: 1.2rem; }
+.key-takeaways li { font-size: 0.98rem; line-height: 1.7; color: var(--charcoal-light); margin-bottom: 0.4rem; }
+.post-table { overflow-x: auto; margin: 1.25rem 0 1.5rem; }
+.post-table table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 0.92rem; }
+.post-table th, .post-table td { text-align: left; padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--blush); color: var(--charcoal-light); line-height: 1.5; }
+.post-table th { background: var(--blush-light); color: var(--charcoal); font-weight: 500; }
 @media (max-width: 640px) {
   .hero-secondary, .product-link, .btn-secondary, .cred-link, .footer-links a, .footer-contact a, .back-link { display: inline-flex; align-items: center; min-height: 44px; }
   .footer-links li { margin-bottom: 0.2rem; }
