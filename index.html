@@ -705,5 +705,13 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </div>
 </div>
 
+<script>
+// Deep link: knownlovedcoaching.com/#interest-list opens the interest list form
+(function(){
+  function maybeOpen(){ if (location.hash === '#interest-list' && typeof openModal === 'function') { openModal('preregister'); } }
+  window.addEventListener('load', maybeOpen);
+  window.addEventListener('hashchange', maybeOpen);
+})();
+</script>
 </body>
 </html>
