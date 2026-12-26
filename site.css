@@ -955,3 +955,5 @@ footer {
   .compare-grid td::before { content: attr(data-label) ": "; font-weight: 500; color: var(--charcoal); }
 }
 @media (max-width: 640px) { .stat-row { gap: 1.25rem 1rem; } .page-wrap { padding-top: 7rem; } .post-index time { min-width: 0; } }
+.byline { font-size: 0.9rem; color: var(--warm-gray); margin: -0.25rem 0 1.25rem; }
+.byline a { color: inherit; text-decoration: underline; }
