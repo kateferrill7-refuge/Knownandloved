@@ -41,12 +41,13 @@ def main():
     if issues: sys.exit("Draft needs edits before it can be added:\n- " + "\n- ".join(issues))
     title, body, faq = newposts.render(a.draft)
     if len(faq) < 3: sys.exit("draft needs an FAQ section with at least 3 question and answer pairs")
+    if not 30 <= len(title) <= 60: print(f"Note: title is {len(title)} characters; 30 to 60 reads best in search results.")
     y, m, d = map(int, date.split("-")); long_date = f"{MONTHS[m-1]} {d}, {y}"
     img = sum(ord(c) for c in a.slug) % 6 + 1
     url = f"{DOMAIN}/blog-{a.slug}.html"
     desc = a.excerpt if len(a.excerpt) <= 155 else a.excerpt[:152].rsplit(" ", 1)[0] + "..."
     art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": date, "dateModified": date,
-           "author": {"@type": "Person", "name": "Kate Ferrill", "url": DOMAIN + "/#about"},
+           "author": {"@type": "Person", "name": "Kate Ferrill", "url": DOMAIN + "/kate-ferrill.html"},
            "publisher": {"@type": "Organization", "name": "Known & Loved Coaching", "url": DOMAIN + "/"},
            "mainEntityOfPage": url, "description": desc, "image": f"{DOMAIN}/hero-{img}.webp"}
     fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
