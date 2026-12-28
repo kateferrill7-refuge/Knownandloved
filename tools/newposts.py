@@ -25,8 +25,9 @@ def render(src_path):
                 i += 1
             out.append("</ul></div>")
             continue
-        if t == "FAQ":
-            mode = "faq"; out.append("<h2>Frequently asked questions</h2>"); i += 1; continue
+        if t == "FAQ" or t.startswith("FAQ:"):
+            head = t[4:].strip() if t.startswith("FAQ:") and t[4:].strip() else "Questions readers often ask"
+            mode = "faq"; out.append(f"<h2>{esc(head)}</h2>"); i += 1; continue
         if "\t" in t:
             rows = []
             while i < len(lines) and "\t" in lines[i]:

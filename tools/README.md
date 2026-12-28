@@ -23,7 +23,7 @@ Draft format (plain text):
 
     More text.
 
-    FAQ
+    FAQ: A heading that fits this post, such as Questions about money and control
 
     A question?
 
