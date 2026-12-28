@@ -25,27 +25,27 @@
   "redirects": [
     {
       "source": "/blog-what-it-means-to-heal-from-the-inside-out.html",
-      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog-what-the-bible-says-about-healing-your-nervous-system.html",
-      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
-      "permanent": true
-    },
-    {
-      "source": "/blog-when-prayer-isnt-enough.html",
-      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "destination": "/blog-healing-from-the-inside-out.html",
       "permanent": true
     },
     {
       "source": "/blog-finding-god-in-the-body.html",
-      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "destination": "/blog-healing-from-the-inside-out.html",
       "permanent": true
     },
     {
       "source": "/blog-you-dont-have-to-choose-between-faith-and-healing.html",
-      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "destination": "/blog-healing-from-the-inside-out.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-when-prayer-isnt-enough.html",
+      "destination": "/blog-prayer-and-your-nervous-system.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-what-the-bible-says-about-healing-your-nervous-system.html",
+      "destination": "/blog-prayer-and-your-nervous-system.html",
       "permanent": true
     },
     {
@@ -59,18 +59,18 @@
       "permanent": true
     },
     {
-      "source": "/blog-why-you-feel-frozen-anxious-or-numb-after-abuse.html",
-      "destination": "/blog-why-abuse-stays-in-the-body.html",
-      "permanent": true
-    },
-    {
       "source": "/blog-the-missing-piece-in-abuse-recovery.html",
       "destination": "/blog-why-abuse-stays-in-the-body.html",
       "permanent": true
     },
     {
+      "source": "/blog-why-you-feel-frozen-anxious-or-numb-after-abuse.html",
+      "destination": "/blog-frozen-anxious-or-numb-after-abuse.html",
+      "permanent": true
+    },
+    {
       "source": "/blog-5-gentle-somatic-practices-to-feel-safe-again.html",
-      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "destination": "/blog-frozen-anxious-or-numb-after-abuse.html",
       "permanent": true
     },
     {
