@@ -3,11 +3,110 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Content-Security-Policy-Report-Only", "value": "default-src 'self' https:; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data:; connect-src 'self' https:; frame-src https:; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy-Report-Only",
+          "value": "default-src 'self' https:; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' https: data:; connect-src 'self' https:; frame-src https:; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/blog-what-it-means-to-heal-from-the-inside-out.html",
+      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-what-the-bible-says-about-healing-your-nervous-system.html",
+      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-when-prayer-isnt-enough.html",
+      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-finding-god-in-the-body.html",
+      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-you-dont-have-to-choose-between-faith-and-healing.html",
+      "destination": "/blog-healing-from-the-inside-out-faith-and-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-why-your-body-wont-let-you-forget.html",
+      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-narcissistic-abuse-gets-stuck-in-your-body.html",
+      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-why-you-feel-frozen-anxious-or-numb-after-abuse.html",
+      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-the-missing-piece-in-abuse-recovery.html",
+      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-5-gentle-somatic-practices-to-feel-safe-again.html",
+      "destination": "/blog-why-abuse-stays-in-the-body.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-why-healing-in-community-works.html",
+      "destination": "/blog-healing-in-community-and-finding-support.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-what-is-refuge-and-is-it-right-for-me.html",
+      "destination": "/blog-healing-in-community-and-finding-support.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-to-know-when-you-are-ready-for-support.html",
+      "destination": "/blog-healing-in-community-and-finding-support.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-when-keeping-the-peace-is-actually-hurting-you.html",
+      "destination": "/blog-keeping-the-peace-and-boundary-guilt.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-boundary-guilt-is-not-a-sign-you-are-doing-something-wrong.html",
+      "destination": "/blog-keeping-the-peace-and-boundary-guilt.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-getting-your-emotional-power-back.html",
+      "destination": "/blog-where-is-my-power-in-this-chaos.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog-what-to-do-when-your-reputation-is-being-ruined.html",
+      "destination": "/blog-what-if-no-one-believes-me.html",
+      "permanent": true
     }
   ]
 }
