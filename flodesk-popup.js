@@ -8,7 +8,7 @@
     if (!testing && window.localStorage.getItem(key)) return;
     window.localStorage.setItem(key, '1');
   } catch (e) {}
-  if (!document.querySelector('script[src*="flodesk"]')) {
+  if (!document.querySelector('script[src*="assets.flodesk.com"]')) {
     (function (w, d, t, h, s, n) {
       w.FlodeskObject = n;
       var fn = function () {
