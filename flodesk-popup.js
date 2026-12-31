@@ -1,6 +1,13 @@
-// Flodesk popup form. Loads the Flodesk script once, then starts the popup form.
+// Flodesk popup form. Shows on a visitor's first visit only, then loads the Flodesk script once.
+// To test again, add ?popup=test to any page address.
 (function () {
   var formId = '6b367e1362e753eb7f1a8a99';
+  var key = 'kl_popup_seen';
+  var testing = /[?&]popup=test\b/.test(window.location.search);
+  try {
+    if (!testing && window.localStorage.getItem(key)) return;
+    window.localStorage.setItem(key, '1');
+  } catch (e) {}
   if (!document.querySelector('script[src*="flodesk"]')) {
     (function (w, d, t, h, s, n) {
       w.FlodeskObject = n;
