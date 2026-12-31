@@ -6,7 +6,15 @@ def render(src_path):
     title = lines[0].strip()
     out, faq = [], []
     i, mode = 1, "main"
-    esc = lambda t: html.escape(t, quote=False)
+    def esc(t):
+        t = html.escape(t, quote=False)
+        a = lambda u, x: f'<a href="{u}" target="_blank" rel="noopener">{x}</a>'
+        t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", lambda m: a(m.group(2), m.group(1)), t)
+        def bare(m):
+            u = m.group(1); tail = ""
+            while u and u[-1] in ".,;:!?)": tail = u[-1] + tail; u = u[:-1]
+            return a(u, u) + tail
+        return re.sub(r'(?<!href=")(?<!">)(https?://[^\s<]+)', bare, t)
     def table(rows):
         head, body = rows[0], rows[1:]
         h = "".join(f'<th scope="col">{esc(c)}</th>' for c in head)

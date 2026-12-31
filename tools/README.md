@@ -23,6 +23,8 @@ Draft format (plain text):
 
     More text.
 
+    Link words with [free consultation](https://paperbell.me/knownandloved). Bare web addresses also become clickable.
+
     FAQ: A heading that fits this post, such as Questions about money and control
 
     A question?
